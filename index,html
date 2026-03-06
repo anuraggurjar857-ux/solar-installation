@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Anil Gopal Solar Installation</title>
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+header{
+background:#0a7d3b;
+color:white;
+padding:20px;
+text-align:center;
+}
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+section{
+padding:30px;
+text-align:center;
+}
+.services{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+.card{
+background:white;
+padding:20px;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Anil Gopal Solar Installation</h1>
+<p>Solar Panel Installation & Maintenance</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome to Our Solar Services</h2>
+<p>We provide professional solar panel installation for homes and businesses.</p>
+</section>
+
+<section>
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Solar Panel Installation</h3>
+<p>High quality solar panel installation for homes.</p>
+</div>
+
+<div class="card">
+<h3>Maintenance</h3>
+<p>Solar system repair and maintenance services.</p>
+</div>
+
+<div class="card">
+<h3>Consultation</h3>
+<p>Free consultation for solar energy solutions.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Contact Us</h2>
+<p>Phone: Your Number</p>
+<p>Email: Your Email</p>
+<p>Location: Rajasthan, India</p>
+</section>
+
+<footer>
+<p>© 2026 Anil Gopal Solar Installation</p>
+</footer>
+
+</body>
+</html>
